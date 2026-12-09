@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="28dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:gravity="center"
+            android:text="Registration"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:background="#4778C5" />
+
+        <EditText
+            android:id="@+id/nameInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="16dp"
+            android:hint="Full name"
+            android:padding="12dp"
+            android:textColor="#222222"
+            android:textColorHint="#666666"
+            android:backgroundTint="#D5E0E3"
+            android:inputType="textPersonName" />
+
+        <EditText
+            android:id="@+id/addressInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:hint="Address"
+            android:padding="12dp"
+            android:textColor="#222222"
+            android:textColorHint="#666666"
+            android:backgroundTint="#D5E0E3"
+            android:inputType="textPostalAddress" />
+
+        <EditText
+            android:id="@+id/emailInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:hint="Email"
+            android:padding="12dp"
+            android:textColor="#222222"
+            android:textColorHint="#666666"
+            android:backgroundTint="#D5E0E3"
+            android:inputType="textEmailAddress" />
+
+        <EditText
+            android:id="@+id/usernameRegisterInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:hint="Username"
+            android:padding="12dp"
+            android:textColor="#222222"
+            android:textColorHint="#666666"
+            android:backgroundTint="#D5E0E3"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/contactInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:hint="Contact Number"
+            android:padding="12dp"
+            android:textColor="#222222"
+            android:textColorHint="#666666"
+            android:backgroundTint="#D5E0E3"
+            android:inputType="phone" />
+
+        <EditText
+            android:id="@+id/registerPasswordInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:hint="Password"
+            android:padding="12dp"
+            android:textColor="#222222"
+            android:textColorHint="#666666"
+            android:backgroundTint="#D5E0E3"
+            android:inputType="textPassword" />
+
+        <CheckBox
+            android:id="@+id/showRegisterPassword"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Show Password"
+            android:textColor="#444444"
+            android:buttonTint="#4778C5"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/confirmPasswordInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="4dp"
+            android:hint="Confirm Password"
+            android:padding="12dp"
+            android:textColor="#222222"
+            android:textColorHint="#666666"
+            android:backgroundTint="#D5E0E3"
+            android:inputType="textPassword" />
+
+        <CheckBox
+            android:id="@+id/showConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Show Confirm Password"
+            android:textColor="#444444"
+            android:buttonTint="#4778C5"
+            android:textSize="14sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/registerButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="16dp"
+            android:text="REGISTER"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#4778C5"
+            app:cornerRadius="12dp" />
+
+    </LinearLayout>
+</ScrollView>

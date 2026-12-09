@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="28dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:gravity="center"
+            android:text="Confirmation"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:background="#4778C5" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="26dp"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:text="✓ Registration complete"
+            android:textColor="#263238"
+            android:textSize="16sp"
+            android:background="#EAF1F2" />
+
+        <TextView
+            android:id="@+id/confirmationName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:textColor="#263238"
+            android:textSize="16sp"
+            android:background="#EAF1F2" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="125dp"
+            android:layout_marginTop="8dp"
+            android:gravity="top"
+            android:padding="12dp"
+            android:text="Share summary"
+            android:textColor="#263238"
+            android:textSize="16sp"
+            android:background="#EAF1F2" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/homeButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="50dp"
+            android:text="HOME"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#4778C5"
+            app:cornerRadius="12dp" />
+
+    </LinearLayout>
+</ScrollView>
